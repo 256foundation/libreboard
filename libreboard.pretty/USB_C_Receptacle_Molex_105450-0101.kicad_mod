@@ -433,15 +433,8 @@
 		)
 	)
 	(embedded_fonts no)
-	(model "${KICAD9_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_Molex_105450-0101.step"
-		(offset
-			(xyz 0 0 0)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz 0 0 0)
-		)
-	)
+	(model "${KIPRJMOD}/libreboard.3dshapes/USB-C_1054500101_C134092.step"
+    (offset (xyz 0 -0.5 0.1))
+    (scale (xyz 1 1 1))
+    (rotate (xyz 0 0 180)))
 )

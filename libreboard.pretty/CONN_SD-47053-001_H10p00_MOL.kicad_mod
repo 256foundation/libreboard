@@ -268,15 +268,8 @@
 		(uuid "188c2761-14e7-4fcc-b510-1cdc95320e25")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/3d/0470531000.stp"
-		(offset
-			(xyz -3.75 0 2.5)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz -90 -0 -0)
-		)
-	)
+	(model "${KIPRJMOD}/libreboard.3dshapes/0470531000.stp"
+    (offset (xyz -3.75 0 2.5))
+    (scale (xyz 1 1 1))
+    (rotate (xyz -90 0 0)))
 )

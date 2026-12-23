@@ -582,4 +582,8 @@
 		(uuid "4490142f-31f1-4628-bde1-e882e4eee26a")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/libreboard.3dshapes/BatteryHolder_Keystone_3000_1x12mm.step"
+    (offset (xyz 0 0 -0.1))
+    (scale (xyz 1 1 1))
+    (rotate (xyz 0 0 0)))
 )

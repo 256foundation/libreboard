@@ -15210,6 +15210,50 @@
 				(xyz 90 -180 -90)
 			)
 		)
+		(model "${KIPRJMOD}/libreboard.3dshapes/SMTSO2015CTJ_C2916320.step"
+			(offset
+				(xyz 0 -28.25 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/libreboard.3dshapes/SMTSO2015CTJ_C2916320.step"
+			(offset
+				(xyz 0 -40.25 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/libreboard.3dshapes/SMTSO2015CTJ_C2916320.step"
+			(offset
+				(xyz 0 -58.25 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/libreboard.3dshapes/SMTSO2015CTJ_C2916320.step"
+			(offset
+				(xyz 0 -78.25 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "libreboard:MountingHole_2.7mm_M2.5_DIN965"
 		(layer "F.Cu")
@@ -16248,7 +16292,7 @@
 			(uuid "70af437c-72ab-422c-b241-048a49a47396")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/3d/0470531000.stp"
+		(model "${KIPRJMOD}/libreboard.3dshapes/0470531000.stp"
 			(offset
 				(xyz -3.75 0 2.5)
 			)
@@ -16256,7 +16300,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 -0 -0)
+				(xyz -90 0 0)
 			)
 		)
 	)
@@ -17711,6 +17755,17 @@
 			(uuid "299520a2-d2e7-4b52-bc22-d2774e32852e")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/libreboard.3dshapes/7790.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 0)
+			)
+		)
 	)
 	(footprint "libreboard:CONN_SD-47053-001_H10p00_MOL"
 		(layer "F.Cu")
@@ -20538,6 +20593,17 @@
 			(uuid "71297845-d724-4ebc-9128-bb11584b6f21")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/libreboard.3dshapes/BLM15PX221SN1D.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
@@ -23091,6 +23157,17 @@
 			(uuid "5ca06fb6-3457-4cd8-af7a-86eb0d8e77be")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/libreboard.3dshapes/BatteryHolder_Keystone_3000_1x12mm.step"
+			(offset
+				(xyz 0 0 -0.1)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
@@ -29765,15 +29842,15 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_Molex_105450-0101.step"
+		(model "${KIPRJMOD}/libreboard.3dshapes/USB-C_1054500101_C134092.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 -0.5 0.1)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz 0 0 180)
 			)
 		)
 	)
@@ -42154,7 +42231,7 @@
 			(uuid "4618e2aa-1bc3-4da6-836d-d7f3e131c0b5")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/Texas_RGV0016A_VQFN-16-1EP_4x4mm_P0.65mm_EP2.1x2.1mm.step"
+		(model "${KIPRJMOD}/libreboard.3dshapes/QFN-16-1EP_4x4mm_P0.65mm_EP2.1x2.1mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -44749,7 +44826,7 @@
 			(uuid "9e2bb0b3-a3d9-4162-b2a5-354ad814a376")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/CM5IO.3dshapes/SRP5030CC.stp"
+		(model "${KIPRJMOD}/libreboard.3dshapes/SRP5030CC.stp"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -58446,6 +58523,17 @@
 			(uuid "2bf4f8f6-7f6d-46ec-ad86-b1dd0d2293bc")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/libreboard.3dshapes/RYQ0021A.stp"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
@@ -61499,6 +61587,17 @@
 			(uuid "c03ea2f5-3dd7-42f8-9136-995d76993c49")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/libreboard.3dshapes/RYQ0021A.stp"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
@@ -63306,6 +63405,17 @@
 			(uuid "0a6dfd26-9041-4771-8c97-bb9c67348a6e")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/libreboard.3dshapes/7790.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 0)
+			)
+		)
 	)
 	(footprint "libreboard:216989-0001_MOL"
 		(layer "F.Cu")
@@ -65184,15 +65294,15 @@
 			(uuid "7aa4da4a-674c-4a1e-bf10-6392f717f1e7")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/Texas_RNH0030A_WQFN-30-1EP_2.5x4.5mm_P0.4mm_EP1.2x3.2mm.step"
+		(model "${KIPRJMOD}/libreboard.3dshapes/WQFN-30_RNH_C165155.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 0 0.025)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz 0 0 90)
 			)
 		)
 	)
@@ -65892,9 +66002,9 @@
 			(uuid "e66c7620-6526-4349-86ef-b6f8b8c9fa40")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Bourns_SRN8040TA.step"
+		(model "${KIPRJMOD}/libreboard.3dshapes/SRN8040-4R7Y_C6685196.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 0 0.1)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -67915,7 +68025,7 @@
 			(uuid "ff5c3e4c-4464-42df-9489-aa24608503c4")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Oscillator.3dshapes/Oscillator_SMD_ECS_2520MV-xxx-xx-4Pin_2.5x2.0mm.wrl"
+		(model "${KIPRJMOD}/libreboard.3dshapes/Oscillator_SMD_SeikoEpson_SG210-4Pin_2.5x2.0mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -67923,7 +68033,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz 0 0 -90)
 			)
 		)
 	)
@@ -71881,9 +71991,9 @@
 			(uuid "218a32d5-2472-4eda-8084-87517e4a1fb2")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/3d/LED-SMD_4P-L4.0-W1.6-L.wrl"
+		(model "${KIPRJMOD}/libreboard.3dshapes/SK6812SIDE-A-RVS_C2890037.step"
 			(offset
-				(xyz -0.05 -0.5 1)
+				(xyz -0.05 -0.5 1.02)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -76389,9 +76499,9 @@
 			(uuid "95e9fb23-5481-4966-871d-5f36d3d130ee")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Bourns_SRN8040TA.step"
+		(model "${KIPRJMOD}/libreboard.3dshapes/SRN8040-4R7Y_C6685196.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 0 0.1)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -79016,7 +79126,7 @@
 			(uuid "d5f9b5c5-f0df-49c3-9d19-44c401779a38")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Package_QFP.3dshapes/Texas_TQFP-64-1EP_10x10mm_P0.5mm_EP8x8mm_Mask4.44x4.44mm.step"
+		(model "${KIPRJMOD}/libreboard.3dshapes/TQFP-64-1EP_10x10mm_P0.5mm_EP8x8mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -80763,7 +80873,7 @@
 			(uuid "34e7c627-94c2-4584-ad06-4b53e0bc8f70")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/3d/0470531000.stp"
+		(model "${KIPRJMOD}/libreboard.3dshapes/0470531000.stp"
 			(offset
 				(xyz -3.75 0 2.5)
 			)
@@ -80771,7 +80881,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 -0 -0)
+				(xyz -90 0 0)
 			)
 		)
 	)
@@ -82693,6 +82803,17 @@
 			(uuid "f234d017-ee30-4156-b64f-b8946aa5b1c8")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/libreboard.3dshapes/DB0016A.stp"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0805_2012Metric"
 		(layer "F.Cu")
@@ -83380,15 +83501,15 @@
 			(uuid "b7256d76-8b4a-41bf-9828-68856076e37e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-223-5.step"
+		(model "${KIPRJMOD}/libreboard.3dshapes/SOT-223-5_C130904.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 0 0.1)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz 0 0 90)
 			)
 		)
 	)

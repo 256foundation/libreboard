@@ -182,15 +182,8 @@
 		(layers "F.Cu" "F.Paste" "F.Mask")
 		(uuid "6e2b89f9-f966-43f5-a6f4-7fc6b9e62740")
 	)
-	(model "${KIPRJMOD}/3d/LED-SMD_4P-L4.0-W1.6-L.wrl"
-		(offset
-			(xyz -0.05 -0.5 1)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz 0 0 180)
-		)
-	)
+	(model "${KIPRJMOD}/libreboard.3dshapes/SK6812SIDE-A-RVS_C2890037.step"
+    (offset (xyz -0.05 -0.5 1.02))
+    (scale (xyz 1 1 1))
+    (rotate (xyz 0 0 180)))
 )

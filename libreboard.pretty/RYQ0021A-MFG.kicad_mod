@@ -533,4 +533,8 @@
 		(uuid "5d6518e6-49ca-4bad-85d8-e22ce6f89ddd")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/libreboard.3dshapes/RYQ0021A.stp"
+    (offset (xyz 0 0 0))
+    (scale (xyz 1 1 1))
+    (rotate (xyz 0 0 0)))
 )
