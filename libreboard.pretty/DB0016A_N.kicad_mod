@@ -273,4 +273,8 @@
 		(uuid "e83740a1-f126-4cf9-912d-f1740beccd00")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/libreboard.3dshapes/DB0016A.stp"
+    (offset (xyz 0 0 0))
+    (scale (xyz 1 1 1))
+    (rotate (xyz 0 0 0)))
 )

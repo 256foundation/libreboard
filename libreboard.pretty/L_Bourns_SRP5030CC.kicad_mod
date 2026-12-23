@@ -339,15 +339,8 @@
 		(roundrect_rratio 0.25)
 		(uuid "75aed92d-5743-48f8-b099-b6602d249a7c")
 	)
-	(model "${KIPRJMOD}/CM5IO.3dshapes/SRP5030CC.stp"
-		(offset
-			(xyz 0 0 0)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz 0 0 0)
-		)
-	)
+	(model "${KIPRJMOD}/libreboard.3dshapes/SRP5030CC.stp"
+    (offset (xyz 0 0 0))
+    (scale (xyz 1 1 1))
+    (rotate (xyz 0 0 0)))
 )
